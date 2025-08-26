@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giridhar Nelluri - Software Developer Portfolio</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* Custom styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* bg-gray-900 */
+            color: #D1D5DB; /* text-gray-300 */
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <nav class="flex items-center justify-between">
+                <!-- Replace with your name or logo -->
+                <a href="#" class="text-2xl font-bold text-white">GN</a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="hover:text-sky-400 transition-colors">About</a>
+                    <a href="#skills" class="hover:text-sky-400 transition-colors">Skills</a>
+                    <a href="#projects" class="hover:text-sky-400 transition-colors">Projects</a>
+                    <a href="#certifications" class="hover:text-sky-400 transition-colors">Certifications</a>
+                    <a href="#contact" class="bg-sky-500 hover:bg-sky-600 text-white font-medium py-2 px-4 rounded-lg transition-colors">Contact</a>
+                </div>
+                <button id="mobile-menu-button" class="md:hidden text-white">
+                    <i data-lucide="menu"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden fixed top-0 left-0 w-full h-full bg-gray-900 bg-opacity-95 z-40">
+        <div class="flex flex-col items-center justify-center h-full space-y-8">
+            <a href="#about" class="mobile-menu-link text-2xl">About</a>
+            <a href="#skills" class="mobile-menu-link text-2xl">Skills</a>
+            <a href="#projects" class="mobile-menu-link text-2xl">Projects</a>
+            <a href="#certifications" class="mobile-menu-link text-2xl">Certifications</a>
+            <a href="#contact" class="mobile-menu-link text-2xl">Contact</a>
+             <button id="mobile-menu-close" class="absolute top-6 right-6 text-white">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+    </div>
+
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="min-h-screen flex items-center pt-20">
+            <div class="container mx-auto px-6 text-center">
+                <div class="max-w-4xl mx-auto">
+                    <!-- Your Name -->
+                    <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-tight mb-4">
+                        Hi, I'm <span class="gradient-text">Giridhar Nelluri</span>
+                    </h1>
+                    <!-- Your Title -->
+                    <p class="text-2xl md:text-3xl text-gray-300 mb-8">
+                        A Computer Science graduate passionate about Machine Learning, Full-Stack Development, and Cloud Technologies.
+                    </p>
+                    <div class="flex justify-center space-x-4">
+                        <a href="#projects" class="bg-sky-500 hover:bg-sky-600 text-white font-bold py-3 px-8 rounded-full transition-transform duration-300 hover:scale-105">View My Work</a>
+                        <a href="#contact" class="bg-gray-700 hover:bg-gray-600 text-white font-bold py-3 px-8 rounded-full transition-transform duration-300 hover:scale-105">Get In Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 md:py-32">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center text-white mb-12">About Me</h2>
+                <div class="max-w-3xl mx-auto text-lg text-center leading-relaxed">
+                    <!-- Your Personal Bio -->
+                    <p class="mb-4">
+                        I'm a recent Computer Science Engineering graduate with hands-on experience in Machine Learning, Full-Stack Development, and Cloud Technologies. I am proficient in Python and Java, with a demonstrated ability to build end-to-end ML applications.
+                    </p>
+                    <p>
+                        I'm currently seeking entry-level opportunities in Software Development or ML Engineering to leverage my technical skills while pursuing AWS certifications.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 md:py-32 bg-gray-800/50">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center text-white mb-16">My Tech Stack</h2>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-8 max-w-5xl mx-auto">
+                    <!-- Your Skills -->
+                    <div class="flex flex-col items-center p-4 glass-effect rounded-lg">
+                        <img src="https://placehold.co/64x64/facc15/000000?text=Py" alt="Python Icon" class="h-16 w-16 mb-2 rounded-full">
+                        <span class="font-medium text-white">Python</span>
+                    </div>
+                    <div class="flex flex-col items-center p-4 glass-effect rounded-lg">
+                         <img src="https://placehold.co/64x64/f97316/ffffff?text=Java" alt="Java Icon" class="h-16 w-16 mb-2 rounded-full">
+                        <span class="font-medium text-white">Java</span>
+                    </div>
+                    <div class="flex flex-col items-center p-4 glass-effect rounded-lg">
+                        <img src="https://placehold.co/64x64/22c55e/ffffff?text=HTML" alt="HTML Icon" class="h-16 w-16 mb-2 rounded-full">
+                        <span class="font-medium text-white">HTML/CSS</span>
+                    </div>
+                     <!-- <div class="flex flex-col items-center p-4 glass-effect rounded-lg">
+                        <img src="https://placehold.co/64x64/ec4899/ffffff?text=SL" alt="Streamlit Icon" class="h-16 w-16 mb-2 rounded-full">
+                        <span class="font-medium text-white">Streamlit</span>
+                    </div> -->
+                    <div class="flex flex-col items-center p-4 glass-effect rounded-lg">
+                        <img src="https://placehold.co/64x64/3b82f6/ffffff?text=SQL" alt="MySQL Icon" class="h-16 w-16 mb-2 rounded-full">
+                        <span class="font-medium text-white">MySQL</span>
+                    </div>
+                    <div class="flex flex-col items-center p-4 glass-effect rounded-lg">
+                        <img src="https://placehold.co/64x64/10b981/ffffff?text=MDB" alt="MongoDB Icon" class="h-16 w-16 mb-2 rounded-full">
+                        <span class="font-medium text-white">MongoDB</span>
+                    </div>
+                    <div class="flex flex-col items-center p-4 glass-effect rounded-lg">
+                        <img src="https://placehold.co/64x64/f59e0b/ffffff?text=AWS" alt="AWS Icon" class="h-16 w-16 mb-2 rounded-full">
+                        <span class="font-medium text-white">AWS</span>
+                    </div>
+                     <div class="flex flex-col items-center p-4 glass-effect rounded-lg">
+                        <img src="https://placehold.co/64x64/8b5cf6/ffffff?text=ML" alt="Machine Learning Icon" class="h-16 w-16 mb-2 rounded-full">
+                        <span class="font-medium text-white">Machine Learning</span>
+                    </div>
+                    <div class="flex flex-col items-center p-4 glass-effect rounded-lg">
+                        <img src="https://placehold.co/64x64/6366f1/ffffff?text=BI" alt="Power BI Icon" class="h-16 w-16 mb-2 rounded-full">
+                        <span class="font-medium text-white">Power BI</span>
+                    </div>
+                     <!-- <div class="flex flex-col items-center p-4 glass-effect rounded-lg">
+                        <img src="https://placehold.co/64x64/0ea5e9/ffffff?text=NP" alt="NumPy Icon" class="h-16 w-16 mb-2 rounded-full">
+                        <span class="font-medium text-white">NumPy</span>
+                    </div> -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 md:py-32">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center text-white mb-16">Featured Projects</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    
+                    <!-- Project 1 -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 shadow-lg shadow-sky-900/20">
+                        <img src="https://placehold.co/600x400/1e293b/9ca3af?text=Diabetes+Prediction" alt="Diabetes Prediction Project" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-white mb-2">Diabetes Prediction Using ML</h3>
+                            <p class="text-gray-400 mb-4">Developed a predictive model to assess diabetes risk from patient data, achieving 85%+ accuracy. Built an interactive Streamlit web app and deployed on Render.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <!-- Technologies Used -->
+                                <span class="bg-sky-500/20 text-sky-300 text-sm font-medium px-2.5 py-1 rounded-full">Python</span>
+                                <span class="bg-sky-500/20 text-sky-300 text-sm font-medium px-2.5 py-1 rounded-full">Streamlit</span>
+                                <span class="bg-sky-500/20 text-sky-300 text-sm font-medium px-2.5 py-1 rounded-full">Scikit-learn</span>
+                                <span class="bg-sky-500/20 text-sky-300 text-sm font-medium px-2.5 py-1 rounded-full">Render</span>
+                            </div>
+                            <div class="flex space-x-4 mt-4">
+                                <!-- <a href="#" class="text-sky-400 hover:text-sky-300 font-medium flex items-center">Live Demo <i data-lucide="arrow-up-right" class="w-4 h-4 ml-1"></i></a> -->
+                                <!-- GitHub link for Project 1 -->
+                                <a href="https://github.com/Giri78/diabetesprediction" target="_blank" class="text-sky-400 hover:text-sky-300 font-medium flex items-center">Source Code <i data-lucide="github" class="w-4 h-4 ml-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 shadow-lg shadow-sky-900/20">
+                        <img src="https://placehold.co/600x400/1e293b/9ca3af?text=ATS+with+LLM" alt="ATS Project" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-white mb-2">Application Tracking System (ATS)</h3>
+                            <p class="text-gray-400 mb-4">Designed a user-friendly ATS using keyword-matching and Google GenAI for semantic matching to evaluate applicant suitability from resumes.</p>
+                             <div class="flex flex-wrap gap-2 mb-4">
+                                <!-- Technologies Used -->
+                                <span class="bg-green-500/20 text-green-300 text-sm font-medium px-2.5 py-1 rounded-full">Python</span>
+                                <span class="bg-green-500/20 text-green-300 text-sm font-medium px-2.5 py-1 rounded-full">Streamlit</span>
+                                <span class="bg-green-500/20 text-green-300 text-sm font-medium px-2.5 py-1 rounded-full">Google GenAI</span>
+                                <span class="bg-green-500/20 text-green-300 text-sm font-medium px-2.5 py-1 rounded-full">NLP</span>
+                            </div>
+                            <div class="flex space-x-4 mt-4">
+                                <!-- <a href="#" class="text-sky-400 hover:text-sky-300 font-medium flex items-center">Live Demo <i data-lucide="arrow-up-right" class="w-4 h-4 ml-1"></i></a> -->
+                                <!-- GitHub link for Project 2 -->
+                                <a href="https://github.com/Giri78/ATS" target="_blank" class="text-sky-400 hover:text-sky-300 font-medium flex items-center">Source Code <i data-lucide="github" class="w-4 h-4 ml-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="bg-gray-800 rounded-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 shadow-lg shadow-sky-900/20">
+                        <img src="https://placehold.co/600x400/1e293b/9ca3af?text=Profile+Verification" alt="Profile Verification Project" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-white mb-2">Real-Time Profile Verification</h3>
+                            <p class="text-gray-400 mb-4">Engineered a solution to analyze and verify Instagram profiles by extracting metadata and engagement metrics, using ML classification models.</p>
+                             <div class="flex flex-wrap gap-2 mb-4">
+                                <!-- Technologies Used -->
+                                <span class="bg-indigo-500/20 text-indigo-300 text-sm font-medium px-2.5 py-1 rounded-full">Python</span>
+                                <span class="bg-indigo-500/20 text-indigo-300 text-sm font-medium px-2.5 py-1 rounded-full">Pandas</span>
+                                <span class="bg-indigo-500/20 text-indigo-300 text-sm font-medium px-2.5 py-1 rounded-full">Matplotlib</span>
+                                <span class="bg-indigo-500/20 text-indigo-300 text-sm font-medium px-2.5 py-1 rounded-full">Machine Learning</span>
+                            </div>
+                            <div class="flex space-x-4 mt-4">
+                                <!-- GitHub link for Project 3 -->
+                                <a href="https://github.com/Giri78/Instagram-Fake-Profile-Detection" target="_blank" class="text-sky-400 hover:text-sky-300 font-medium flex items-center">Source Code <i data-lucide="github" class="w-4 h-4 ml-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Certifications Section -->
+        <section id="certifications" class="py-20 md:py-32 bg-gray-800/50">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center text-white mb-16">My Certifications</h2>
+                <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
+                    
+                    <div class="bg-gray-800 p-6 rounded-lg glass-effect">
+                        <h3 class="text-xl font-bold text-white mb-2">Responsive Web Design</h3>
+                        <p class="text-gray-400 mb-4">Provider: freeCodeCamp</p>
+                        <a href="https://freecodecamp.org/certification/Giridharn/responsive-web-design" target="_blank" class="text-sky-400 hover:text-sky-300 font-medium flex items-center">View Certificate <i data-lucide="arrow-up-right" class="w-4 h-4 ml-1"></i></a>
+                    </div>
+
+                    <div class="bg-gray-800 p-6 rounded-lg glass-effect">
+                        <h3 class="text-xl font-bold text-white mb-2">HTML and CSS in depth</h3>
+                        <p class="text-gray-400 mb-4">Provider: Coursera (Meta)</p>
+                        <a href="https://coursera.org/verify/WKU59DTSL4D6" target="_blank" class="text-sky-400 hover:text-sky-300 font-medium flex items-center">View Certificate <i data-lucide="arrow-up-right" class="w-4 h-4 ml-1"></i></a>
+                    </div>
+                    
+                    <div class="bg-gray-800 p-6 rounded-lg glass-effect">
+                        <h3 class="text-xl font-bold text-white mb-2">Introduction to Front-End Development</h3>
+                        <p class="text-gray-400 mb-4">Provider: Coursera (Meta)</p>
+                        <a href="https://coursera.org/verify/33UA64JWWX4X" target="_blank" class="text-sky-400 hover:text-sky-300 font-medium flex items-center">View Certificate <i data-lucide="arrow-up-right" class="w-4 h-4 ml-1"></i></a>
+                    </div>
+
+                    <div class="bg-gray-800 p-6 rounded-lg glass-effect">
+                        <h3 class="text-xl font-bold text-white mb-2">Introduction to Java and Object-Oriented Programming</h3>
+                        <p class="text-gray-400 mb-4">Provider: Coursera (University of Pennsylvania)</p>
+                        <a href="https://coursera.org/verify/YGWJWRPEVTVR" target="_blank" class="text-sky-400 hover:text-sky-300 font-medium flex items-center">View Certificate <i data-lucide="arrow-up-right" class="w-4 h-4 ml-1"></i></a>
+                    </div>
+
+                    <div class="bg-gray-800 p-6 rounded-lg glass-effect">
+                        <h3 class="text-xl font-bold text-white mb-2">Programming In Java</h3>
+                        <p class="text-gray-400 mb-4">Provider: NPTEL</p>
+                        <a href="http://googleusercontent.com/file_content/2" target="_blank">
+                        </a>
+                    </div>
+
+                    <div class="bg-gray-800 p-6 rounded-lg glass-effect">
+                        <h3 class="text-xl font-bold text-white mb-2">Python Data Structures</h3>
+                        <p class="text-gray-400 mb-4">Provider: Coursera (University of Michigan)</p>
+                        <a href="https://coursera.org/verify/YH94BZM59ERU" target="_blank" class="text-sky-400 hover:text-sky-300 font-medium flex items-center">View Certificate <i data-lucide="arrow-up-right" class="w-4 h-4 ml-1"></i></a>
+                    </div>
+                    
+                     <div class="bg-gray-800 p-6 rounded-lg glass-effect">
+                        <h3 class="text-xl font-bold text-white mb-2">Programming for Everybody (Getting Started with Python)</h3>
+                        <p class="text-gray-400 mb-4">Provider: Coursera (University of Michigan)</p>
+                        <a href="https://coursera.org/verify/JQ7BBCRTDRVE" target="_blank" class="text-sky-400 hover:text-sky-300 font-medium flex items-center">View Certificate <i data-lucide="arrow-up-right" class="w-4 h-4 ml-1"></i></a>
+                    </div>
+
+                    <div class="bg-gray-800 p-6 rounded-lg glass-effect">
+                        <h3 class="text-xl font-bold text-white mb-2">The Structured Query Language (SQL)</h3>
+                        <p class="text-gray-400 mb-4">Provider: Coursera (University of Colorado Boulder)</p>
+                        <a href="https://coursera.org/verify/6Y78YZJFC86N" target="_blank" class="text-sky-400 hover:text-sky-300 font-medium flex items-center">View Certificate <i data-lucide="arrow-up-right" class="w-4 h-4 ml-1"></i></a>
+                    </div>
+                    
+                    <div class="bg-gray-800 p-6 rounded-lg glass-effect">
+                        <h3 class="text-xl font-bold text-white mb-2">Power BI for Beginners</h3>
+                        <p class="text-gray-400 mb-4">Provider: Simplilearn</p>
+                         <!-- User should replace the src with an image of their certificate -->
+                        <a href="https://placehold.co/800x600/1e293b/ffffff?text=Your+Simplilearn+Certificate" target="_blank">
+                        </a>
+                    </div>
+                    
+                    <div class="bg-gray-800 p-6 rounded-lg glass-effect">
+                        <h3 class="text-xl font-bold text-white mb-2">Introduction to Soft Skills</h3>
+                        <p class="text-gray-400 mb-4">Provider: TCS iON</p>
+                         <!-- User should replace the src with an image of their certificate -->
+                        <a href="https://placehold.co/800x600/1e293b/ffffff?text=Your+TCS+Certificate" target="_blank">
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 md:py-32">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold text-white mb-4">Get In Touch</h2>
+                <p class="text-lg text-gray-400 mb-8 max-w-2xl mx-auto">
+                    I'm currently open to new opportunities and collaborations. Feel free to reach out if you have a project in mind or just want to connect!
+                </p>
+                <!-- Your email -->
+                <a href="mailto:giridharnelluri31@gmail.com" class="inline-block bg-sky-500 hover:bg-sky-600 text-white font-bold py-3 px-8 rounded-full text-lg transition-transform duration-300 hover:scale-105">
+                    Say Hello
+                </a>
+                <div class="flex justify-center space-x-6 mt-12">
+                     <!-- Your social media links -->
+                    <a href="https://github.com/Giri78" target="_blank" class="text-gray-400 hover:text-sky-400 transition-colors"><i data-lucide="github" class="w-8 h-8"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-sky-400 transition-colors"><i data-lucide="linkedin" class="w-8 h-8"></i></a>
+                    <!-- <a href="#" class="text-gray-400 hover:text-sky-400 transition-colors"><i data-lucide="twitter" class="w-8 h-8"></i></a> -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-gray-900">
+        <div class="container mx-auto px-6 text-center text-gray-500">
+            <!-- Your name -->
+            <p>&copy; 2025 Giridhar Nelluri. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenuClose = document.getElementById('mobile-menu-close');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuLinks = document.querySelectorAll('.mobile-menu-link');
+
+        const toggleMenu = () => {
+            mobileMenu.classList.toggle('hidden');
+        };
+
+        mobileMenuButton.addEventListener('click', toggleMenu);
+        mobileMenuClose.addEventListener('click', toggleMenu);
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+
+        // Sticky Header on Scroll
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('glass-effect');
+            } else {
+                header.classList.remove('glass-effect');
+            }
+        });
+    </script>
+</body>
+</html>
